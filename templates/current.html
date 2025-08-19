@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Robot — 实时电流</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <style>
+        /* 可选的简单样式，只影响当前页面 */
+        #info {
+            font-size: 1.4rem;
+            margin: 1.2rem 0;
+        }
+
+        #info span {
+            font-weight: bold;
+            margin: 0 .3rem;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>实时电流监控</h1>
+
+    <div id="info">
+        电流：<span id="cur">待刷新</span> A |
+        功率：<span id="pwr">待刷新</span> W |
+        最大功率：<span id="max">待刷新</span> W <!-- ★ 新增 -->
+    </div>
+    <p style="font-size:0.9rem;color:#666;">
+        数值每 5 秒刷新一次
+    </p>
+
+    <!-- 页面跳转 -->
+    <p>
+
+        <a href="{{ url_for('tasks_page') }}">→ 任务执行</a> |
+        <a href="{{ url_for('camera_page') }}">→ 摄像头</a> |
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <a href="{{ url_for('params_page') }}">→ 参数调节</a>
+    </p>
+
+    <!-- 内联脚本：首屏立即拉一次，之后每 5 秒刷新 -->
+    <script src="{{ url_for('static', filename='js/current.js') }}"></script>
+
+</body>
+
+</html>

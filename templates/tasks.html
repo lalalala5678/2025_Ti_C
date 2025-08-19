@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Robot — 任务执行</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+    <h1>任务执行</h1>
+
+    <!-- 任务按钮 -->
+    <div id="tasks">
+        {% for task in ("number0","number1", "number2", "number3", "number4", "number5", "number6", "number7",
+        "number8", "number9", "normal_detect","slope_detect",
+        "Delete_all_calibration","camera_test","Calibration_100","Calibration_120","Calibration_140","Calibration_160",
+        "Calibration_180","Calibration_200") %}
+        <button class="task-btn" data-task="{{ task }}">{{ task }}</button>
+        {% endfor %}
+    </div>
+
+    <!-- 输出区 -->
+    <pre id="output"></pre>
+    <!-- 返回首页 -->
+    <p><a href="{{ url_for('camera_page') }}">→ 打开摄像头页面</a></p>
+
+    <p><a href="{{ url_for('index_page') }}">→ 返回首页</a></p>
+
+    <script src="{{ url_for('static', filename='js/tasks.js') }}"></script>
+</body>
+
+</html>

@@ -1,0 +1,22 @@
+=== select_nested_rectangles Debug Log ===
+Total input contours: 13
+Contour 0: approximated vertices = 10, not 4, skipped.
+Candidate 0: area=432476, shape_score=4.94, angle_score=0.98, ratio_score=0.99, center=(1740.541259765625, 1249.206787109375), angle_rect=1.5
+Candidate 1: area=321367, shape_score=3.84, angle_score=0.97, ratio_score=0.72, center=(1738.140625, 1250.2860107421875), angle_rect=1.3
+Contour 3: approximated vertices = 5, not 4, skipped.
+Contour 4: approximated vertices = 9, not 4, skipped.
+Contour 5: approximated vertices = 3, not 4, skipped.
+Contour 6: approximated vertices = 10, not 4, skipped.
+Contour 7: approximated vertices = 3, not 4, skipped.
+Contour 8: approximated vertices = 13, not 4, skipped.
+Contour 9: approximated vertices = 7, not 4, skipped.
+Contour 10: approximated vertices = 2, not 4, skipped.
+Contour 11: approximated vertices = 8, not 4, skipped.
+Candidate 2: area=10198, shape_score=0.00, angle_score=0.00, ratio_score=0.00, center=(373.45068359375, 1699.946044921875), angle_rect=84.9
+Filtered rect_candidates count: 3 (sorted by area)
+Pair (outer=0, inner=1): shape_out=4.94, shape_in=3.84, center_score=0.97, orient_score=0.98, pixel_score=0.00, border_score=0.23, total=11.19
+    border_dists(px): top=48.1, right=46.7, bottom=45.8, left=41.9, range=6.2
+    -> New best pair (outer=0, inner=1) with score 11.19
+Pair (outer=0, inner=2): inner contour not fully inside outer, skip.
+Pair (outer=1, inner=2): inner contour not fully inside outer, skip.
+Best pair found with score 11.19. Returning best outer/inner contours.
